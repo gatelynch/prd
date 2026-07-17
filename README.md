@@ -17,7 +17,7 @@
    - 設計與技術考量（選填）
    - 成功指標
    - 待釐清問題
-4. 將 PRD 儲存至 `tasks/prd-[feature-name].md`
+4. 將 PRD 儲存至專案根目錄下的 `prd-[feature-name].md`
 
 此 skill **只**負責產生 PRD 文件，**不會**實作或建置任何程式碼。
 
